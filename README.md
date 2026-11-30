@@ -1,9 +1,3 @@
-<div align="center">
-
-<a href="https://github.com/rtynbirf/singulyar-a0-audit"><img src="banner.png" width="100%" alt="singulyar-a0-audit — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
-
-</div>
-
 <!--ФОРЖ:МУЗА:НАЧАЛО-->
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/rtynbirf/singulyar-a0-audit@main/repo-muse.svg" width="100%" alt="Муза singulyar-a0-audit: мастерская КУЗНЯ ПОЛИМАТ, кузня ПОЛИМАТ, раунд 12 · REVE=РЕВО" />
@@ -19,8 +13,20 @@
 
 | ФАЙЛОВ | ПАПОК | КОММИТОВ | ОБНОВЛЕНО | РЕЛИЗОВ |
 |---:|---:|---:|---|---:|
-| 150 | 26 | 114 | 2026-11-30 | 1 |
+| 150 | 26 | 115 | 2026-11-30 | 1 |
 <!--ФОРЖ:ПАСПОРТ:КОНЕЦ-->
+
+# singulyar-a0-audit
+
+<div align="center">
+
+<a href="https://github.com/rtynbirf/singulyar-a0-audit"><img src="banner.png" width="100%" alt="singulyar-a0-audit — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
+
+</div>
+
+
+
+
 
 # singulyar-a0-audit
 
